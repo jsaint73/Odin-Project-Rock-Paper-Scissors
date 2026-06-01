@@ -16,12 +16,21 @@ function getComputerChoice(){
 
 /// Declare Player Score Variables
 
-const humanScore = 0;
-const computerScore = 0;
+
 
 ///Writing login for one round of RPS
 
-function playRound(humanChoice,computerChoice){
+
+function capitalize(word) {
+  return word.charAt(0).toUpperCase() + word.slice(1);
+}
+
+
+function playGame(){
+
+    let humanScore = 0;
+let computerScore = 0;
+    function playRound(humanChoice,computerChoice){
     // Converting inputs to lowercase
 
     humanChoice = humanChoice.toLowerCase();
@@ -47,10 +56,14 @@ if (
       `You lose! ${capitalize(computerChoice)} beats ${capitalize(humanChoice)}`
     );
   }
+  
+playRound(getHumanChoice(), getComputerChoice());
+  playRound(getHumanChoice(), getComputerChoice());
+  playRound(getHumanChoice(), getComputerChoice());
+  playRound(getHumanChoice(), getComputerChoice());
+  playRound(getHumanChoice(), getComputerChoice());
+
 }
 
-function capitalize(word) {
-  return word.charAt(0).toUpperCase() + word.slice(1);
 }
-
-
+playGame()
